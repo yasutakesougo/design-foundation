@@ -19,13 +19,7 @@
 
 初案や外部参考を Pattern / Prompt / Foundation へ自動昇格しません。
 
-Agent Skill Architectureの未昇格候補は `references/in-progress/agent-skill-architecture-v1/` に置きます。
-
-この候補はSkill runtimeへ自動適用せず、Human GateやPromotionを変更しません。
-
-Agent Operating Foundationのaccepted authorityは `references/accepted/agent-operating-foundation-v1/` に置きます。
-
-このauthorityはrepositoryのreadback・applicability・refinement・observability境界を示しますが、root `AGENTS.md`、runtime activation、CI enforcementを自動有効化しません。
+リポジトリ内の旧統治・エージェント運用文書は履歴参照のみとし、現行運用正本は別管理です。
 
 ## 目的から探す
 
