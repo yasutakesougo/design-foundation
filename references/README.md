@@ -14,9 +14,9 @@
 
 ## Delegated execution candidate
 
-委任実行の候補契約は `in-progress/delegated-execution-v2/` にあります。
+委任実行の候補契約 `in-progress/delegated-execution-v2/` は凍結しています。履歴参照のみとし、新規着手はしません。
 
-このパスは in-progress candidate であり、accepted authority ではありません。
+このパスは accepted authority ではありません。
 
 ## Design Systems Foundation candidate
 
